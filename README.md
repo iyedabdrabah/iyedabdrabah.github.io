@@ -61,7 +61,7 @@ GitHub Pages reconstruit automatiquement le site. L’URL publique est <https://
 
 ## Mettre à jour le CV ou une image
 
-- **CV** : remplacer `assets/CV_Iyed_Abedrabbou_PFE.pdf` par la nouvelle version (garder le même nom pour que les liens continuent de fonctionner).
+- **CV** : remplacer `assets/CV_Iyed_Abedrabbou_PFE.pdf` par la nouvelle version (garder le même nom pour que les liens continuent de fonctionner). Le PDF actuel est une version 1 page mise en forme à partir du DOCX `CV_Iyed_Abedrabbou_PFE.docx` de décembre 2026 ; si le DOCX évolue, régénérer le PDF (export Word en PDF) puis remplacer le fichier.
 - **Portrait** : remplacer `assets/img/iyed-portrait.webp` (format 4:5, environ 900 × 1200 px).
 - **Image de partage** : remplacer `assets/img/og-image.jpg` (1200 × 630 px).
 - **Couleurs, espacements, polices** : les variables sont regroupées en haut de `assets/css/style.css` (`:root`).
@@ -69,7 +69,8 @@ GitHub Pages reconstruit automatiquement le site. L’URL publique est <https://
 ## Points à garder à l’esprit
 
 - Les projets DeepWoods et WeAreGamers! sont marqués **En cours** : ne pas les présenter comme terminés ou publiés sans mise à jour du contenu.
-- Le CV PDF fourni avec le site contient les informations du CV de novembre 2026. Si le CV DOCX est modifié, régénérer le PDF avant de le remplacer.
+- Le CV PDF fourni avec le site a été régénéré à partir du DOCX le plus récent (décembre 2026) pour harmoniser le nom « Iyed Abedrabbou », le contenu des projets et le lien vers le portfolio. Si une autre mise en forme est souhaitée, exporter le DOCX depuis Word et remplacer le fichier.
+- Le site n’indique nulle part que DeepWoods ou WeAreGamers! sont publiés : ils restent présentés comme des projets en cours.
 - Les captures DeepWoods ont été légèrement éclaircies pour la lisibilité sur le site tout en conservant la direction artistique PS1/VHS.
 
 © 2026 Iyed Abedrabbou. Tous droits réservés.
