@@ -1,6 +1,6 @@
 # Portfolio — Iyed Abedrabbou
 
-Site personnel de candidature à un stage PFE (4 à 6 mois) en développement de jeux vidéo et web.
+Site personnel de candidature à un stage PFE de 14 semaines (25 janvier — 15 mai 2027) en développement de jeux vidéo et web.
 
 - **En ligne (cible)** : <https://iyedabdrabah.github.io/>
 - **Contenu** : sept projets (DeepWoods, WeAreGamers!, Olivéa, TravelTech, animation pilotée par le code, salle d’horreur 3D, laboratoire 3D), compétences, parcours, contact et CV en PDF.
@@ -70,17 +70,18 @@ GitHub Pages reconstruit automatiquement le site. L’URL publique est <https://
 
 ## Médias des projets
 
-- **Captures réelles** : `wag-home.webp`, `wag-gameplay.webp`, `wag-leaderboard.webp` (WeAreGamers!, interface PHP/MySQL capturée en fonctionnement) et `traveltech-home.webp`, `traveltech-explore.webp`, `traveltech-plan.webp`, `traveltech-assistant.webp` (TravelTech, application capturée en français avec le compte de démonstration).
+- **Captures réelles** : `wag-home.webp`, `wag-gameplay.webp` (Rabbit Jump), `wag-memory-match.webp` (Memory Match), `wag-bubble-blast.webp` (Bubble Blast) et `wag-leaderboard.webp` (WeAreGamers!, interface PHP/MySQL capturée en fonctionnement) ; `traveltech-home.webp`, `traveltech-explore.webp`, `traveltech-plan.webp`, `traveltech-assistant.webp` (TravelTech, application capturée en français avec le compte de démonstration).
 - **Rendus Blender d’origine** : `olivea-cover.webp`, `olivea-brand.webp`, `olivea-macro.webp`, `olivea-texture.webp` (issus de `olivea_projetexamen.blend`, moteur EEVEE).
 - **Illustrations éditoriales** : `code-animation-cover.webp`, `horror-room-cover.webp`, `blender-lab-cover.webp` (aucune capture source fournie pour ces trois projets).
-- **DeepWoods** : `deepwoods-bridge.webp`, `deepwoods-character.webp`, `deepwoods-gameplay.webp`.
+- **DeepWoods** : `deepwoods-cult.webp` (membre masqué de la secte, hero), `deepwoods-deer.webp` (cerf en jeu, bandeau du hero), `deepwoods-wolf.webp` (loup en jeu, visuel principal de la fiche), `deepwoods-death.webp` (écran de mort, trois membres de la secte) et `deepwoods-main.webp` (scène principale du pont et de la rivière) — cinq visuels distincts, sans répétition entre le hero, la fiche projet et la visionneuse.
 
 ## Points à garder à l’esprit
 
 - Les projets DeepWoods et WeAreGamers! sont marqués **En cours** : ne pas les présenter comme terminés ou publiés sans mise à jour du contenu.
 - Le CV PDF joint est l’export Word exact du DOCX fourni (une page, mise en forme d’origine conservée) ; le portrait et l’image de partage ont été mis à jour en même temps que le thème bleu/noir.
 - Le site n’indique nulle part que DeepWoods ou WeAreGamers! sont publiés : ils restent présentés comme des projets en cours.
-- Les captures DeepWoods ont été légèrement éclaircies pour la lisibilité sur le site tout en conservant la direction artistique PS1/VHS.
+- Les captures DeepWoods sont issues des scènes et écrans du projet Unity (secte, pont/rivière, loup, cerf, écran de mort) ; l’écran de mort est agrandi en 960 × 540 au plus proche voisin pour préserver le rendu rétro PS1/VHS. Les cinq visuels DeepWoods sont uniques : aucun fichier n’est répété entre le hero, la fiche projet et la visionneuse.
 - Les captures WeAreGamers! et TravelTech proviennent de l’exécution locale des projets avec un compte de démonstration : ce ne sont pas des maquettes.
+- **PFE 2027** : stage de fin de parcours de 14 semaines, du 25 janvier au 15 mai 2027, dans le cadre de la Licence MDW (Département Technologies de l’Informatique, ISET de Kélibia). Encadrement conjoint par un enseignant de l’ISET et un cadre de l’entreprise d’accueil ; soutenance prévue à l’ISET de Kélibia. Le portfolio reste en recherche d’une entreprise d’accueil (ne pas présenter le stage comme déjà obtenu).
 
 © 2026 Iyed Abedrabbou. Tous droits réservés.
