@@ -13,8 +13,9 @@ Site statique volontairement simple, sans framework ni étape de build :
 - HTML5 sémantique et accessible (`index.html`)
 - CSS moderne avec variables et media queries (`assets/css/style.css`)
 - JavaScript natif (`assets/js/main.js`) pour le menu mobile, le lien de navigation actif, les apparitions au défilement, la visionneuse d’images, la copie de l’email et l’année du footer
-- Polices auto-hébergées au format WOFF2 : Instrument Sans, Instrument Serif (italique) et JetBrains Mono
-- Images WebP/PNG/JPG optimisées, favicon SVG/ICO, icônes PWA et image Open Graph 1200 × 630
+- Direction visuelle bleu électrique, noir et bleu nuit : grille et scanlines discrètes, lueurs bleues, accents HUD et typographie gaming
+- Polices auto-hébergées au format WOFF2 : Chakra Petch (titres, navigation), Rajdhani (texte courant), JetBrains Mono (code, métadonnées) et Press Start 2P (accents numériques / HUD)
+- Images WebP/PNG/JPG optimisées, favicon SVG/ICO, icônes PWA et image Open Graph 1200 × 630 au même thème bleu
 
 Aucune requête n’est faite vers un service tiers : le site fonctionne hors ligne et respecte `prefers-reduced-motion`.
 
@@ -61,9 +62,10 @@ GitHub Pages reconstruit automatiquement le site. L’URL publique est <https://
 
 ## Mettre à jour le CV ou une image
 
-- **CV** : remplacer `assets/CV_Iyed_Abedrabbou_PFE.pdf` par la nouvelle version (garder le même nom pour que les liens continuent de fonctionner). Le PDF actuel est une version 1 page mise en forme à partir du DOCX `CV_Iyed_Abedrabbou_PFE.docx` de décembre 2026 ; si le DOCX évolue, régénérer le PDF (export Word en PDF) puis remplacer le fichier.
-- **Portrait** : remplacer `assets/img/iyed-portrait.webp` (format 4:5, environ 900 × 1200 px).
-- **Image de partage** : remplacer `assets/img/og-image.jpg` (1200 × 630 px).
+- **CV** : remplacer `assets/CV_Iyed_Abedrabbou_PFE.pdf` par la nouvelle version (garder le même nom pour que les liens continuent de fonctionner). Le PDF actuel est l’export Word exact (1 page) du DOCX `CV_Iyed_Abedrabbou_PFE.docx` fourni ; si le DOCX évolue, l’exporter de nouveau en PDF depuis Word puis remplacer le fichier.
+- **Portrait** : remplacer `assets/img/iyed-portrait.webp` (format 3:4, `1080 × 1440 px` ; photo actuelle en costume noir, chemise blanche et cravate noire sur fond clair).
+- **Image de partage** : remplacer `assets/img/og-image.jpg` (1200 × 630 px, thème bleu/noir).
+- **Icônes** : `favicon.svg`, `favicon.ico`, `icon-192.png`, `icon-512.png` et `apple-touch-icon.png` reprennent la lanterne bleue sur fond bleu nuit ; le manifeste (`site.webmanifest`) utilise `#050913`.
 - **Couleurs, espacements, polices** : les variables sont regroupées en haut de `assets/css/style.css` (`:root`).
 
 ## Médias des projets
@@ -76,7 +78,7 @@ GitHub Pages reconstruit automatiquement le site. L’URL publique est <https://
 ## Points à garder à l’esprit
 
 - Les projets DeepWoods et WeAreGamers! sont marqués **En cours** : ne pas les présenter comme terminés ou publiés sans mise à jour du contenu.
-- Le CV PDF fourni avec le site a été régénéré à partir du DOCX le plus récent (décembre 2026) pour harmoniser le nom « Iyed Abedrabbou », le contenu des projets et le lien vers le portfolio. Si une autre mise en forme est souhaitée, exporter le DOCX depuis Word et remplacer le fichier.
+- Le CV PDF joint est l’export Word exact du DOCX fourni (une page, mise en forme d’origine conservée) ; le portrait et l’image de partage ont été mis à jour en même temps que le thème bleu/noir.
 - Le site n’indique nulle part que DeepWoods ou WeAreGamers! sont publiés : ils restent présentés comme des projets en cours.
 - Les captures DeepWoods ont été légèrement éclaircies pour la lisibilité sur le site tout en conservant la direction artistique PS1/VHS.
 - Les captures WeAreGamers! et TravelTech proviennent de l’exécution locale des projets avec un compte de démonstration : ce ne sont pas des maquettes.
