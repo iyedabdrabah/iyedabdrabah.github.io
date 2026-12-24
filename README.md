@@ -66,11 +66,19 @@ GitHub Pages reconstruit automatiquement le site. L’URL publique est <https://
 - **Image de partage** : remplacer `assets/img/og-image.jpg` (1200 × 630 px).
 - **Couleurs, espacements, polices** : les variables sont regroupées en haut de `assets/css/style.css` (`:root`).
 
+## Médias des projets
+
+- **Captures réelles** : `wag-home.webp`, `wag-gameplay.webp`, `wag-leaderboard.webp` (WeAreGamers!, interface PHP/MySQL capturée en fonctionnement) et `traveltech-home.webp`, `traveltech-explore.webp`, `traveltech-plan.webp`, `traveltech-assistant.webp` (TravelTech, application capturée en français avec le compte de démonstration).
+- **Rendus Blender d’origine** : `olivea-cover.webp`, `olivea-brand.webp`, `olivea-macro.webp`, `olivea-texture.webp` (issus de `olivea_projetexamen.blend`, moteur EEVEE).
+- **Illustrations éditoriales** : `code-animation-cover.webp`, `horror-room-cover.webp`, `blender-lab-cover.webp` (aucune capture source fournie pour ces trois projets).
+- **DeepWoods** : `deepwoods-bridge.webp`, `deepwoods-character.webp`, `deepwoods-gameplay.webp`.
+
 ## Points à garder à l’esprit
 
 - Les projets DeepWoods et WeAreGamers! sont marqués **En cours** : ne pas les présenter comme terminés ou publiés sans mise à jour du contenu.
 - Le CV PDF fourni avec le site a été régénéré à partir du DOCX le plus récent (décembre 2026) pour harmoniser le nom « Iyed Abedrabbou », le contenu des projets et le lien vers le portfolio. Si une autre mise en forme est souhaitée, exporter le DOCX depuis Word et remplacer le fichier.
 - Le site n’indique nulle part que DeepWoods ou WeAreGamers! sont publiés : ils restent présentés comme des projets en cours.
 - Les captures DeepWoods ont été légèrement éclaircies pour la lisibilité sur le site tout en conservant la direction artistique PS1/VHS.
+- Les captures WeAreGamers! et TravelTech proviennent de l’exécution locale des projets avec un compte de démonstration : ce ne sont pas des maquettes.
 
 © 2026 Iyed Abedrabbou. Tous droits réservés.

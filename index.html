@@ -259,10 +259,23 @@
         </article>
 
         <div class="project-grid">
-          <article class="project-card reveal" aria-labelledby="wag-title">
-            <a class="project-card__media media-link" href="assets/img/wag-cover.webp" data-lightbox data-gallery="wag" data-caption="WeAreGamers! — trois mini-jeux, comptes joueurs et classements" aria-label="Agrandir l’image : WeAreGamers!">
-              <img src="assets/img/wag-cover.webp" width="1200" height="750" alt="WeAreGamers! : cover arcade avec le sprite pixel art du lapin sur trois images d’animation" loading="lazy">
-            </a>
+          <article class="project-card project-card--gallery reveal" aria-labelledby="wag-title">
+            <div class="project-card__media project-gallery">
+              <div class="project-gallery__main">
+                <a class="media-link" href="assets/img/wag-home.webp" data-lightbox data-gallery="wag" data-caption="WeAreGamers! — page d’accueil : pixel art, scores élevés et sélection des mini-jeux" aria-label="Agrandir l’image : page d’accueil de WeAreGamers!">
+                  <img src="assets/img/wag-home.webp" width="1440" height="900" alt="Page d’accueil de WeAreGamers! : titre en pixel art, classement des meilleurs scores et onglets Rabbit Jump, Memory Match et Bubble Blast" loading="lazy">
+                </a>
+                <span class="media-badge"><span class="media-badge__dot" aria-hidden="true"></span>Captures réelles</span>
+              </div>
+              <div class="project-gallery__thumbs" role="group" aria-label="Autres captures de WeAreGamers!">
+                <a class="media-link project-gallery__thumb" href="assets/img/wag-gameplay.webp" data-lightbox data-gallery="wag" data-caption="WeAreGamers! — partie réelle de Rabbit Jump en difficulté Medium" aria-label="Agrandir l’image : partie de Rabbit Jump sur WeAreGamers!">
+                  <img src="assets/img/wag-gameplay.webp" width="1440" height="900" alt="Partie de Rabbit Jump sur WeAreGamers! : lapin en pixel art, score, carottes et vitesse, avec le panneau Comment jouer" loading="lazy">
+                </a>
+                <a class="media-link project-gallery__thumb" href="assets/img/wag-leaderboard.webp" data-lightbox data-gallery="wag" data-caption="WeAreGamers! — classement Top 10 et calcul des scores" aria-label="Agrandir l’image : classement de WeAreGamers!">
+                  <img src="assets/img/wag-leaderboard.webp" width="1440" height="900" alt="Classement Top 10 de WeAreGamers! avec les scores de Rabbit Jump et les règles de score par jeu" loading="lazy">
+                </a>
+              </div>
+            </div>
             <div class="project-card__body">
               <div class="project-meta">
                 <span class="project-meta__num">02 / 07 · Jeu web</span>
@@ -270,20 +283,36 @@
               </div>
               <h3 id="wag-title">WeAreGamers!</h3>
               <p class="project-tagline">Un site d’arcade complet, codé de zéro.</p>
-              <p class="project-desc">Trois mini-jeux — Rabbit Jumper, Memory et Aim Target — avec niveaux de difficulté, comptes utilisateurs, avatars, paramètres et classements par jeu. Le pixel art et l’animation du lapin sont réalisés sur Aseprite.</p>
+              <p class="project-desc">Trois mini-jeux — Rabbit Jump, Memory Match et Bubble Blast — réunis dans une plateforme PHP / MySQL avec niveaux de difficulté, comptes joueurs, avatars, scores et classements. Le pixel art et les animations du lapin sont réalisés sur Aseprite.</p>
               <ul class="tag-list" aria-label="Technologies">
-                <li>JavaScript</li>
                 <li>PHP</li>
-                <li>HTML / CSS</li>
+                <li>MySQL</li>
+                <li>JavaScript</li>
                 <li>Aseprite</li>
               </ul>
             </div>
           </article>
 
-          <article class="project-card reveal" aria-labelledby="olivea-title">
-            <a class="project-card__media media-link" href="assets/img/olivea-cover.webp" data-lightbox data-gallery="olivea" data-caption="Olivéa — identité, packaging 3D et mini-jeu en Python" aria-label="Agrandir l’image : Olivéa">
-              <img src="assets/img/olivea-cover.webp" width="1200" height="750" alt="Olivéa : carte de marque avec le logo olive et aloe vera, la mention crème hydratante et l’étiquette du produit" loading="lazy">
-            </a>
+          <article class="project-card project-card--gallery project-card--render reveal" aria-labelledby="olivea-title">
+            <div class="project-card__media project-gallery">
+              <div class="project-gallery__main">
+                <a class="media-link" href="assets/img/olivea-cover.webp" data-lightbox data-gallery="olivea" data-caption="Olivéa — rendu Blender du pot de crème hydratante ouvert" aria-label="Agrandir l’image : rendu Blender du pot Olivéa">
+                  <img src="assets/img/olivea-cover.webp" width="1600" height="900" alt="Rendu Blender du pot de crème hydratante Olivéa ouvert, avec son couvercle vert, une plante d’aloe vera et des olives" loading="lazy">
+                </a>
+                <span class="media-badge"><span class="media-badge__dot" aria-hidden="true"></span>Rendus Blender</span>
+              </div>
+              <div class="project-gallery__thumbs project-gallery__thumbs--trio" role="group" aria-label="Autres rendus du projet Olivéa">
+                <a class="media-link project-gallery__thumb" href="assets/img/olivea-brand.webp" data-lightbox data-gallery="olivea" data-caption="Olivéa — pot fermé et identité de marque" aria-label="Agrandir l’image : pot Olivéa fermé">
+                  <img src="assets/img/olivea-brand.webp" width="1600" height="900" alt="Pot de crème Olivéa fermé avec le nom de marque en 3D, rendu Blender" loading="lazy">
+                </a>
+                <a class="media-link project-gallery__thumb" href="assets/img/olivea-macro.webp" data-lightbox data-gallery="olivea" data-caption="Olivéa — gros plan sur l’étiquette du pot" aria-label="Agrandir l’image : étiquette du pot Olivéa">
+                  <img src="assets/img/olivea-macro.webp" width="1600" height="900" alt="Gros plan sur l’étiquette du pot Olivéa : logo, mention BIO et 50 ml, rendu Blender" loading="lazy">
+                </a>
+                <a class="media-link project-gallery__thumb" href="assets/img/olivea-texture.webp" data-lightbox data-gallery="olivea" data-caption="Olivéa — texture de crème dans le pot" aria-label="Agrandir l’image : texture de crème Olivéa">
+                  <img src="assets/img/olivea-texture.webp" width="1600" height="900" alt="Texture de crème hydratante tourbillonnée dans le pot Olivéa, rendu Blender" loading="lazy">
+                </a>
+              </div>
+            </div>
             <div class="project-card__body">
               <div class="project-meta">
                 <span class="project-meta__num">03 / 07 · Projet créatif</span>
@@ -291,7 +320,7 @@
               </div>
               <h3 id="olivea-title">Olivéa</h3>
               <p class="project-tagline">Une marque naturelle, de l’idée au jeu.</p>
-              <p class="project-desc">Création d’une marque de cosmétique naturelle à l’huile d’olive et à l’aloe vera : logo, packaging 3D, publicité sous Blender et mini-jeu en Python.</p>
+              <p class="project-desc">Création d’une marque de cosmétique naturelle à l’huile d’olive et à l’aloe vera : identité, packaging 3D, étiquette et texture de crème travaillés dans Blender, publicité et mini-jeu en Python.</p>
               <ul class="tag-list" aria-label="Technologies et disciplines">
                 <li>Blender</li>
                 <li>Python</li>
@@ -302,26 +331,48 @@
           </article>
         </div>
 
-        <div class="mini-grid">
-          <article class="mini-project reveal" aria-labelledby="traveltech-title">
-            <a class="mini-project__media media-link" href="assets/img/traveltech-cover.webp" data-lightbox data-gallery="traveltech" data-caption="TravelTech — backend Symfony, API GraphQL et authentification JWT" aria-label="Agrandir l’image : TravelTech">
-              <img src="assets/img/traveltech-cover.webp" width="1200" height="500" alt="TravelTech : requête GraphQL et itinéraire Tunis–Djerba dans une fenêtre d’application" loading="lazy">
-            </a>
-            <div class="mini-project__body">
-              <div class="project-meta">
-                <span class="project-meta__num">04 / 07 · Application web</span>
-              </div>
-              <h3 id="traveltech-title">TravelTech</h3>
-              <p>Backend Symfony 5.4 en MVC, API GraphQL, authentification JWT et base MySQL pour un assistant de voyage.</p>
-              <ul class="tag-list" aria-label="Technologies">
-                <li>Symfony</li>
-                <li>GraphQL</li>
-                <li>JWT</li>
-                <li>MySQL</li>
-              </ul>
+        <article class="project-showcase reveal" aria-labelledby="traveltech-title">
+          <div class="project-showcase__media">
+            <div class="project-showcase__main">
+              <a class="media-link" href="assets/img/traveltech-home.webp" data-lightbox data-gallery="traveltech" data-caption="TravelTech — accueil : planifier un voyage et parcourir les destinations" aria-label="Agrandir l’image : accueil de TravelTech">
+                <img src="assets/img/traveltech-home.webp" width="1440" height="900" alt="Page d’accueil de TravelTech : présentation de l’application, formulaire de planification et tableau des destinations en pixel art" loading="lazy">
+              </a>
+              <span class="media-badge"><span class="media-badge__dot" aria-hidden="true"></span>Captures réelles</span>
             </div>
-          </article>
+            <div class="project-showcase__thumbs" role="group" aria-label="Autres captures de TravelTech">
+              <a class="media-link project-showcase__thumb" href="assets/img/traveltech-explore.webp" data-lightbox data-gallery="traveltech" data-caption="TravelTech — explorer les destinations et suggérer des idées selon les envies" aria-label="Agrandir l’image : explorer les destinations dans TravelTech">
+                <img src="assets/img/traveltech-explore.webp" width="1440" height="900" alt="Écran Explorer de TravelTech : recherche, filtres par centres d’intérêt et catalogue de destinations" loading="lazy">
+              </a>
+              <a class="media-link project-showcase__thumb" href="assets/img/traveltech-plan.webp" data-lightbox data-gallery="traveltech" data-caption="TravelTech — formulaire de planification : pays, jours, budget et centres d’intérêt" aria-label="Agrandir l’image : planifier un voyage dans TravelTech">
+                <img src="assets/img/traveltech-plan.webp" width="1440" height="900" alt="Écran Planifier un voyage de TravelTech : pays, nombre de jours, budget, devise et centres d’intérêt" loading="lazy">
+              </a>
+              <a class="media-link project-showcase__thumb" href="assets/img/traveltech-assistant.webp" data-lightbox data-gallery="traveltech" data-caption="TravelTech — assistant conversationnel et suggestions de questions" aria-label="Agrandir l’image : assistant de TravelTech">
+                <img src="assets/img/traveltech-assistant.webp" width="1440" height="900" alt="Écran Assistant de TravelTech : questions suggérées et champ de message" loading="lazy">
+              </a>
+            </div>
+          </div>
+          <div class="project-showcase__body">
+            <div class="project-meta">
+              <span class="project-meta__num">04 / 07 · Application web</span>
+            </div>
+            <h3 id="traveltech-title">TravelTech</h3>
+            <p class="project-tagline">Un assistant de voyage, du formulaire à l’itinéraire.</p>
+            <p class="project-desc">Application web de planification de voyages : catalogue de destinations, suggestions selon les envies et le budget, itinéraires générés jour par jour et assistant conversationnel. Backend Symfony 5.4 en MVC, API GraphQL, authentification JWT et base MySQL.</p>
+            <ul class="feature-list">
+              <li>Backend <strong>Symfony 5.4</strong> (MVC), API <strong>GraphQL</strong> et authentification <strong>JWT</strong>.</li>
+              <li>Destinations, favoris, planification de voyages et assistant avec historique.</li>
+              <li>Base <strong>MySQL</strong> : comptes, itinéraires, messages et conseils générés.</li>
+            </ul>
+            <ul class="tag-list" aria-label="Technologies">
+              <li>Symfony</li>
+              <li>GraphQL</li>
+              <li>JWT</li>
+              <li>MySQL</li>
+            </ul>
+          </div>
+        </article>
 
+        <div class="mini-grid">
           <article class="mini-project reveal" aria-labelledby="code-anim-title">
             <a class="mini-project__media media-link" href="assets/img/code-animation-cover.webp" data-lightbox data-gallery="code-animation" data-caption="Animation pilotée par le code — composants C# réutilisables sous Unity" aria-label="Agrandir l’image : Animation pilotée par le code">
               <img src="assets/img/code-animation-cover.webp" width="1200" height="500" alt="Éditeur de code affichant une classe C# PlayerAnimator avec une timeline d’images clés" loading="lazy">
@@ -358,7 +409,7 @@
             </div>
           </article>
 
-          <article class="mini-project reveal" aria-labelledby="blender-lab-title">
+          <article class="mini-project mini-project--wide reveal" aria-labelledby="blender-lab-title">
             <a class="mini-project__media media-link" href="assets/img/blender-lab-cover.webp" data-lightbox data-gallery="blender-lab" data-caption="Laboratoire 3D — bras robotique animé sous Blender" aria-label="Agrandir l’image : Laboratoire 3D">
               <img src="assets/img/blender-lab-cover.webp" width="1200" height="500" alt="Bras robotique bleu et cuivre dans Blender, avec la mention des contraintes et modificateurs" loading="lazy">
             </a>
