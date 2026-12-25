@@ -986,6 +986,7 @@ button { font: inherit; color: inherit; }
 }
 .feature-list strong { color: var(--cream); font-weight: 600; }
 .project-featured__body .tag-list { margin-top: auto; padding-top: 4px; }
+.project-repo { align-self: flex-start; margin-top: 16px; }
 
 .project-grid,
 .mini-grid {

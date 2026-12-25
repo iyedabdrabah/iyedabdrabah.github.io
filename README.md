@@ -1,23 +1,23 @@
 # Portfolio — Iyed Abedrabbou
 
-Site personnel de candidature à un stage PFE (25 janvier — 15 mai 2027) en développement de jeux vidéo et web.
+Personal application website for a PFE internship (25 January — 15 May 2027) in game and web development.
 
-- **En ligne (cible)** : <https://iyedabdrabah.github.io/>
-- **Contenu** : sept projets (DeepWoods, WeAreGamers!, Olivéa, TravelTech, animation pilotée par le code, salle d’horreur 3D, laboratoire 3D), compétences, parcours, contact et CV en PDF.
-- **Langue** : français.
+- **Live:** <https://iyedabdrabah.github.io/>
+- **Content:** seven projects (DeepWoods, WeAreGamers!, Olivéa, TravelTech, code-driven animation, 3D horror room, 3D modeling lab), skills, background, contact, and PDF CV.
+- **Language:** French.
 
 ## Stack
 
-Site statique volontairement simple, sans framework ni étape de build :
+A deliberately simple static site with no framework or build step:
 
-- HTML5 sémantique et accessible (`index.html`)
-- CSS moderne avec variables et media queries (`assets/css/style.css`)
-- JavaScript natif (`assets/js/main.js`) pour le menu mobile, le lien de navigation actif, les apparitions au défilement, la visionneuse d’images, la copie de l’email et l’année du footer
-- Direction visuelle bleu électrique, noir et bleu nuit : grille et scanlines discrètes, lueurs bleues, accents HUD et typographie gaming
-- Polices auto-hébergées au format WOFF2 : Chakra Petch (titres, navigation), Rajdhani (texte courant), JetBrains Mono (code, métadonnées) et Press Start 2P (accents numériques / HUD)
-- Images WebP/PNG/JPG optimisées, favicon SVG/ICO, icônes PWA et image Open Graph 1200 × 630 au même thème bleu
+- Semantic, accessible HTML5 (`index.html`)
+- Modern CSS with variables and media queries (`assets/css/style.css`)
+- Vanilla JavaScript (`assets/js/main.js`) for the mobile menu, active navigation link, scroll reveals, image lightbox, email copy button, and footer year
+- Visual direction: electric blue, black, and night blue — subtle grid and scanlines, blue glows, HUD accents, and gaming typography
+- Self-hosted WOFF2 fonts: Chakra Petch (headings, navigation), Rajdhani (body), JetBrains Mono (code, metadata), and Press Start 2P (numeric/HUD accents)
+- Optimized WebP/PNG/JPG images, SVG/ICO favicon, PWA icons, and a 1200 × 630 Open Graph image using the same blue theme
 
-Aucune requête n’est faite vers un service tiers : le site fonctionne hors ligne et respecte `prefers-reduced-motion`.
+No requests are made to third-party services: the site works offline and respects `prefers-reduced-motion`.
 
 ## Structure
 
@@ -36,53 +36,51 @@ portfolio/
     └── img/
 ```
 
-## Prévisualiser en local
+## Preview locally
 
-Avec PHP (déjà installé via XAMPP) :
+With PHP (already installed via XAMPP), from the portfolio folder:
 
 ```powershell
-cd C:\Users\Iyed\portfolio
 C:\xampp\php\php.exe -S 127.0.0.1:8770
 ```
 
-Puis ouvrir <http://127.0.0.1:8770/>. Un simple double-clic sur `index.html` fonctionne aussi, mais le serveur local est plus proche des conditions réelles.
+Then open <http://127.0.0.1:8770/>. Double-clicking `index.html` also works, but the local server is closer to the real hosting conditions.
 
-## Déployer sur GitHub Pages
+## Deploy to GitHub Pages
 
-Le dépôt `iyedabdrabah/iyedabdrabah.github.io` publie la branche `main` à la racine. Pour mettre à jour le site :
+The `iyedabdrabah/iyedabdrabah.github.io` repository publishes the `main` branch from the repository root. To update the site, from the portfolio folder:
 
 ```powershell
-cd C:\Users\Iyed\portfolio
 git add -A
-git commit -m "Description de la modification"
+git commit -m "Description of the change"
 git push
 ```
 
-GitHub Pages reconstruit automatiquement le site. L’URL publique est <https://iyedabdrabah.github.io/>.
+GitHub Pages rebuilds automatically. The public URL is <https://iyedabdrabah.github.io/>.
 
-## Mettre à jour le CV ou une image
+## Updating the CV or an image
 
-- **CV** : remplacer `assets/CV_Iyed_Abedrabbou_PFE.pdf` par la nouvelle version (garder le même nom). Les liens du site ajoutent un paramètre de version (`?v=20261224c`) pour forcer le rafraîchissement du cache : le mettre à jour à chaque nouveau PDF. Le PDF actuel est l’export Word (1 page) du DOCX `CV_Iyed_Abedrabbou_PFE.docx` mis à jour : dates du PFE sans durée (25 janvier — 15 mai 2027), noms réels des jeux WeAreGamers! (Rabbit Jump, Memory Match, Bubble Blast), stacks PHP 8 / MySQL et PHP 7.4 / Symfony 5.4 / GraphQL / JWT précisées. Le DOCX source a aussi été recopié dans `OneDrive\Documents`. Les anciens fichiers `CV_Iyed_Abdrabbah_PFE_FR_Design*.pdf`, `CV_Iyed_Abdrabou_PFE_FR.pdf` et `CV - Iyed Abdrabbah - Stage PFE.pdf` datent d’octobre/novembre 2026 et contiennent encore « 4 à 6 mois » et les anciens noms de jeux : ne pas les utiliser. Si le DOCX évolue, l’exporter de nouveau en PDF depuis Word puis remplacer le fichier.
-- **Portrait** : remplacer `assets/img/iyed-portrait.webp` (format 3:4, `1080 × 1440 px` ; photo actuelle en costume noir, chemise blanche et cravate noire sur fond clair).
-- **Image de partage** : remplacer `assets/img/og-image.jpg` (1200 × 630 px, thème bleu/noir).
-- **Icônes** : `favicon.svg`, `favicon.ico`, `icon-192.png`, `icon-512.png` et `apple-touch-icon.png` reprennent la lanterne bleue sur fond bleu nuit ; le manifeste (`site.webmanifest`) utilise `#050913`.
-- **Couleurs, espacements, polices** : les variables sont regroupées en haut de `assets/css/style.css` (`:root`).
+- **CV:** replace `assets/CV_Iyed_Abedrabbou_PFE.pdf` with the new version (keep the same filename). Site links add a version query parameter (`?v=20261225a`) to bypass the browser cache: update it for every new PDF. The current PDF is the one-page Word export of the updated DOCX `CV_Iyed_Abedrabbou_PFE.docx`: PFE dates without a stated duration (25 January — 15 May 2027), the real WeAreGamers! game names (Rabbit Jump, Memory Match, Bubble Blast), and accurate stacks for PHP 8 / MySQL and PHP 7.4 / Symfony 5.4 / GraphQL / JWT. The source DOCX was also copied to the local Documents backup. The older files `CV_Iyed_Abdrabbah_PFE_FR_Design*.pdf`, `CV_Iyed_Abdrabou_PFE_FR.pdf`, and `CV - Iyed Abdrabbah - Stage PFE.pdf` date from October/November 2026 and still contain “4 to 6 months” and the old game names: do not use them. If the DOCX changes, export it to PDF from Word again and replace the file.
+- **Portrait:** replace `assets/img/iyed-portrait.webp` (3:4, 1080 × 1440 px; current photo in a black suit, white shirt, and black tie on a light background).
+- **Share image:** replace `assets/img/og-image.jpg` (1200 × 630 px, blue/black theme).
+- **Icons:** `favicon.svg`, `favicon.ico`, `icon-192.png`, `icon-512.png`, and `apple-touch-icon.png` reuse the blue lantern on a night-blue background; the manifest (`site.webmanifest`) uses `#050913`.
+- **Colors, spacing, fonts:** variables are grouped at the top of `assets/css/style.css` (`:root`).
 
-## Médias des projets
+## Project media
 
-- **Captures réelles** : `wag-home.webp`, `wag-gameplay.webp` (Rabbit Jump), `wag-memory-match.webp` (Memory Match), `wag-bubble-blast.webp` (Bubble Blast) et `wag-leaderboard.webp` (WeAreGamers!, interface PHP/MySQL capturée en fonctionnement) ; `traveltech-home.webp`, `traveltech-explore.webp`, `traveltech-plan.webp`, `traveltech-assistant.webp` (TravelTech, application capturée en français avec le compte de démonstration).
-- **Rendus Blender d’origine** : `olivea-cover.webp`, `olivea-brand.webp`, `olivea-macro.webp`, `olivea-texture.webp` (issus de `olivea_projetexamen.blend`, moteur EEVEE).
-- **Illustrations éditoriales** : `code-animation-cover.webp`, `horror-room-cover.webp`, `blender-lab-cover.webp` (aucune capture source fournie pour ces trois projets).
-- **DeepWoods** : `deepwoods-cult.webp` (membre masqué de la secte, hero), `deepwoods-deer.webp` (cerf en jeu, bandeau du hero), `deepwoods-wolf.webp` (loup en jeu, visuel principal de la fiche), `deepwoods-death.webp` (écran de mort, trois membres de la secte) et `deepwoods-main.webp` (scène principale du pont et de la rivière) — cinq captures de jeu ; plus quatre aperçus de modèles 3D issus des rendus Blender du projet : `deepwoods-model-marcos.webp` (Marcos), `deepwoods-model-cultist.webp` (cultiste masqué), `deepwoods-model-wolf.webp` (loup) et `deepwoods-model-cabin.webp` (cabane). Neuf visuels DeepWoods au total, tous distincts et sans répétition entre le hero, la fiche projet et la visionneuse.
+- **Real captures:** `wag-home.webp`, `wag-gameplay.webp` (Rabbit Jump), `wag-memory-match.webp` (Memory Match), `wag-bubble-blast.webp` (Bubble Blast), and `wag-leaderboard.webp` (WeAreGamers!, captured while the PHP/MySQL interface was running); `traveltech-home.webp`, `traveltech-explore.webp`, `traveltech-plan.webp`, and `traveltech-assistant.webp` (TravelTech, captured in French with the demo account).
+- **Original Blender renders:** `olivea-cover.webp`, `olivea-brand.webp`, `olivea-macro.webp`, `olivea-texture.webp` (from `olivea_projetexamen.blend`, EEVEE).
+- **Editorial illustrations:** `code-animation-cover.webp`, `horror-room-cover.webp`, `blender-lab-cover.webp` (no source capture was provided for these three projects).
+- **DeepWoods:** `deepwoods-cult.webp` (masked cult member, hero image), `deepwoods-deer.webp` (in-game deer, hero banner), `deepwoods-wolf.webp` (in-game wolf, main project-card visual), `deepwoods-death.webp` (death screen with three cult members), and `deepwoods-main.webp` (main bridge and river scene) — five in-game captures; plus four 3D model previews from the project's Blender renders: `deepwoods-model-marcos.webp` (Marcos), `deepwoods-model-cultist.webp` (masked cultist), `deepwoods-model-wolf.webp` (wolf), and `deepwoods-model-cabin.webp` (cabin). Nine DeepWoods visuals in total, all distinct, with no duplication between the hero, project card, and viewer.
 
-## Points à garder à l’esprit
+## Things to keep in mind
 
-- Les projets DeepWoods et WeAreGamers! sont marqués **En cours** : ne pas les présenter comme terminés ou publiés sans mise à jour du contenu.
-- Le CV PDF joint est l’export Word du DOCX mis à jour (une page, contenu corrigé et mis en forme) ; le portrait et l’image de partage ont été mis à jour en même temps que le thème bleu/noir.
-- Le site n’indique nulle part que DeepWoods ou WeAreGamers! sont publiés : ils restent présentés comme des projets en cours.
-- Les captures DeepWoods sont issues des scènes et écrans du projet Unity (secte, pont/rivière, loup, cerf, écran de mort) et les aperçus 3D proviennent des rendus des modèles du projet (Marcos, cultiste masqué, loup, cabane) ; l’écran de mort est agrandi en 960 × 540 au plus proche voisin pour préserver le rendu rétro PS1/VHS. Les neuf visuels DeepWoods sont uniques : aucun fichier n’est répété entre le hero, la fiche projet et la visionneuse.
-- Les captures WeAreGamers! et TravelTech proviennent de l’exécution locale des projets avec un compte de démonstration : ce ne sont pas des maquettes.
-- **PFE 2027** : stage de fin de parcours du 25 janvier au 15 mai 2027, dans le cadre de la Licence MDW (Département Technologies de l’Informatique, ISET de Kélibia), sans durée chiffrée affichée (seules les dates confirmées sont utilisées). Encadrement conjoint par un enseignant de l’ISET et un cadre de l’entreprise d’accueil ; soutenance prévue à l’ISET de Kélibia. Le portfolio reste en recherche d’une entreprise d’accueil (ne pas présenter le stage comme déjà obtenu).
-- **Liens de projets** : aucun dépôt, démo ou gameplay public n’est disponible pour l’instant (DeepWoods pointe vers un dépôt GitHub local non public, `WeAreGamers-` ne contient qu’un `.gitattributes`, TravelTech et Olivéa n’ont pas de dépôt public). Aucun lien fictif n’est ajouté aux fiches projets.
+- **Project statuses match the current reality:** DeepWoods is marked “En développement” (in development), WeAreGamers! as an academic full-stack project (“Projet académique”), TravelTech as an academic backend/API project, and Olivéa as an academic 3D and interactive project. Do not present any of them as finished, deployed, or having a live demo without updating the content.
+- The attached CV PDF is the Word export of the updated DOCX (one page, corrected content and formatting); the portrait and share image were updated at the same time as the blue/black theme.
+- The site does not state anywhere that any of the four main projects is deployed or has a live demo: each card states its actual local or academic status.
+- The DeepWoods captures come from the Unity project's scenes and screens (cult, bridge/river, wolf, deer, death screen), and the 3D previews come from renders of the project's models (Marcos, masked cultist, wolf, cabin). The death screen is enlarged to at most 960 × 540 with nearest-neighbour scaling to preserve the retro PS1/VHS look. All nine DeepWoods visuals are unique: no file is reused between the hero, project card, and viewer.
+- The WeAreGamers! and TravelTech captures come from running the projects locally with a demo account: they are not mockups.
+- **PFE 2027:** final-year internship from 25 January to 15 May 2027, as part of the Licence MDW (Department of Information Technologies, ISET de Kélibia), with no numeric duration displayed (only the confirmed dates are used). Joint supervision by an ISET teacher and a host-company mentor; defense planned at ISET de Kélibia. The portfolio is still looking for a host company (do not present the internship as secured).
+- **Project links:** DeepWoods stays private and has no public repository link. WeAreGamers!, TravelTech, and Olivéa link to their real public GitHub repositories (`iyedabdrabah/WeAreGamers`, `iyedabdrabah/TravelTech`, `iyedabdrabah/Olivea`); no live demo, deployed build, or gameplay video is linked because none is available.
 
-© 2026 Iyed Abedrabbou. Tous droits réservés.
+© 2026 Iyed Abedrabbou. All rights reserved.
